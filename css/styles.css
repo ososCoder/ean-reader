@@ -15,6 +15,7 @@
   font-synthesis: none;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 50% -20%, #1d3047 0, var(--bg) 58%); color: var(--text); }
 button, input { font: inherit; }
 button { cursor: pointer; }
